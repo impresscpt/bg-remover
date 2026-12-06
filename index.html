@@ -34,24 +34,22 @@
       text-align: center;
 
     }
-    .company-logo {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 0 auto 12px;
-      width: min(100%, 340px);
-      overflow: hidden;
-      border-radius: 12px;
-    }
-    .company-logo iframe {
-      display: block;
-      width: 300px;
-      max-width: 100%;
-      height: 220px;
-      border: 0;
-      border-radius: 12px;
-      background: rgba(255,255,255,.12);
-    }
+.company-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto 12px;
+}
+
+.company-logo img {
+  display: block;
+  width: 50%;
+  max-width: 50%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
     .site-header h1 { margin: 0 0 8px; font-size: clamp(23px, 4vw, 35px); }
     .site-header p { margin: 0; color: rgba(255,255,255,.93); }
     main { width: min(1120px, 100%); margin: 26px auto; padding: 0 16px 36px; }
@@ -163,14 +161,10 @@
 <body>
   <header class="site-header">
     <div class="company-logo">
-      <iframe
+      <img
         src="https://scontent.fdac5-1.fna.fbcdn.net/v/t39.30808-6/931865006_122109657135562385_1917730299475787073_n.jpg?stp=dst-jpg_tt6&cstp=mx2170x725&ctp=s2170x725&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGqotKg1OuF1WucR700nFeuZ2DWniYK3CtnYNaeJgrcK_Bvw1ijQoMpwFWfBxZCjwheuEaWFdaiPmN5J21Qris3&_nc_ohc=rLECt6zoopoQ7kNvwEXe7-W&_nc_oc=AdpdiV_hfg7EypUNz9G4VDysfv8U8WtdMn-k675KUTHKrTxU5yn-X8SVtMTcgB2CN4U&_nc_zt=23&_nc_ht=scontent.fdac5-1.fna&_nc_gid=ClVPbskd7gUB_vTHgLh8Eg&_nc_ss=7b3a8&oh=00_AQVDK2ra5Ty6L24UIy0rVul_aVF4lAphIXe76WTwIZM9uw&oe=6B1B46EA"
-        title="Impress Computer & Air Service Facebook photo"
-        scrolling="no"
-        frameborder="0"
-        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-        allowfullscreen="true">
-      </iframe>
+        alt="ইমপ্রেস লোগো"
+        loading="eager">
     </div>
     <h1>ইমপ্রেস AI Background Remover</h1>
     <p>এক ক্লিকে ব্যাকগ্রাউন্ড রিমুভ • আসল রেজুলেশন • নিজের পছন্দের ব্যাকগ্রাউন্ড</p>
